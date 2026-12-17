@@ -1,3 +1,4 @@
 # pimp_labx2
 Ce fichier a été édité sur github.
-## pourquoi git ?
+Et maintenant en local .
+## Pourquoi git ?
